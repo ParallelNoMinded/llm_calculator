@@ -1,0 +1,6 @@
+{
+  "name": "LLM Sizing Architect",
+  "description": "Professional resource calculator for LLM inference (VRAM, CPU, RAM) based on target RPS and model parameters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
